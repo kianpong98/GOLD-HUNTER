@@ -3,18 +3,14 @@
   "source": "SPDR Gold Shares official historical archive",
   "sourceUrl": "https://www.spdrgoldshares.com/usa/gld/",
   "archiveUrl": "https://api.spdrgoldshares.com/api/v1/historical-archive?exchange=NYSE&lang=en&product=gld",
-  "updatedAt": "2026-12-01T11:30:38.541403+00:00",
-  "dataUpdatedAt": "2026-12-01T11:30:38.541403+00:00",
-  "checkedAt": "2026-12-01T11:30:38.541403+00:00",
-  "lastSuccessfulConnectionAt": "2026-12-01T11:30:38.541403+00:00",
-  "officialDate": "2026-11-30",
-  "latestHoldings": 1032.44,
-  "dailyChange": 4.56,
+  "updatedAt": "2026-12-02T18:00:28.919661+00:00",
+  "dataUpdatedAt": "2026-12-02T18:00:28.919661+00:00",
+  "checkedAt": "2026-12-02T18:00:28.919661+00:00",
+  "lastSuccessfulConnectionAt": "2026-12-02T18:00:28.919661+00:00",
+  "officialDate": "2026-12-01",
+  "latestHoldings": 1031.58,
+  "dailyChange": -0.86,
   "records": [
-    {
-      "date": "2026-10-19",
-      "holdings": 1058.47
-    },
     {
       "date": "2026-10-20",
       "holdings": 1060.18
@@ -130,6 +126,10 @@
     {
       "date": "2026-11-30",
       "holdings": 1032.44
+    },
+    {
+      "date": "2026-12-01",
+      "holdings": 1031.58
     }
   ]
 }
