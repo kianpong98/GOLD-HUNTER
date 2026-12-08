@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-08T03:32:49.075398+00:00",
+  "updatedAt": "2026-12-08T14:50:10.195461+00:00",
   "gold": {
-    "price": 3809.4,
-    "changePct": 0.6499682942295473,
-    "timestamp": "2026-12-08T03:22:40+00:00",
+    "price": 3812.1,
+    "changePct": 0.721306277742542,
+    "timestamp": "2026-12-08T14:39:56+00:00",
     "source": "Yahoo Finance GC=F",
     "delayed": true
   },
   "dxy": {
-    "price": 104.713,
-    "changePct": 0.06593784641258782,
-    "timestamp": "2026-12-08T03:22:44+00:00",
+    "price": 104.755,
+    "changePct": 0.10607392683764955,
+    "timestamp": "2026-12-08T14:40:08+00:00",
     "source": "Yahoo Finance DX-Y.NYB",
     "delayed": true
   },
