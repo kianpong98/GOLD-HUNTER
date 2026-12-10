@@ -1,14 +1,20 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-04T17:51:52.631489+00:00",
+  "updatedAt": "2026-12-10T15:50:28.223670+00:00",
   "metrics": {
     "jobless_claims": {
-      "actual": "181K",
-      "previous": "191K",
-      "period": "2026-11-28",
-      "observationDate": "2026-11-28",
+      "actual": "193K",
+      "previous": "181K",
+      "period": "2026-12-05",
+      "observationDate": "2026-12-05",
       "source": "FRED (official-source series)",
       "history": [
+        {
+          "period": "2026-12-05",
+          "observationDate": "2026-12-05",
+          "actual": "193K",
+          "previous": "181K"
+        },
         {
           "period": "2026-11-28",
           "observationDate": "2026-11-28",
@@ -62,12 +68,6 @@
           "observationDate": "2026-10-03",
           "actual": "198K",
           "previous": "199K"
-        },
-        {
-          "period": "2026-09-26",
-          "observationDate": "2026-09-26",
-          "actual": "199K",
-          "previous": "198K"
         }
       ]
     },
@@ -211,11 +211,16 @@
     },
     "cpi_yoy": {
       "actual": "3.7%",
-      "previous": "3.4%",
-      "period": "2026-09",
+      "previous": "",
+      "period": "2026-11",
       "observationDate": "2026-09-01",
       "source": "U.S. Bureau of Labor Statistics",
       "history": [
+        {
+          "period": "2026-11",
+          "actual": "3.7%",
+          "previous": ""
+        },
         {
           "period": "2026-09",
           "actual": "3.7%",
@@ -260,21 +265,21 @@
           "period": "2026-01",
           "actual": "2.4%",
           "previous": "2.7%"
-        },
-        {
-          "period": "2025-12",
-          "actual": "2.7%",
-          "previous": "2.7%"
         }
       ]
     },
     "core_cpi_yoy": {
-      "actual": "2.6%",
-      "previous": "2.4%",
-      "period": "2026-09",
+      "actual": "2.9%",
+      "previous": "",
+      "period": "2026-11",
       "observationDate": "2026-09-01",
       "source": "U.S. Bureau of Labor Statistics",
       "history": [
+        {
+          "period": "2026-11",
+          "actual": "2.9%",
+          "previous": ""
+        },
         {
           "period": "2026-09",
           "actual": "2.6%",
@@ -318,11 +323,6 @@
         {
           "period": "2026-01",
           "actual": "2.5%",
-          "previous": "2.6%"
-        },
-        {
-          "period": "2025-12",
-          "actual": "2.6%",
           "previous": "2.6%"
         }
       ]
