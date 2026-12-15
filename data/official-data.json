@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-10T15:50:28.223670+00:00",
+  "updatedAt": "2026-12-15T23:43:57.823324+00:00",
   "metrics": {
     "jobless_claims": {
       "actual": "193K",
@@ -328,15 +328,20 @@
       ]
     },
     "ppi_yoy": {
-      "actual": "6.5%",
+      "actual": "5.7%",
       "previous": "6.3%",
-      "period": "2026-10",
+      "period": "2026-11",
       "observationDate": "2026-05",
       "source": "U.S. Bureau of Labor Statistics",
       "history": [
         {
+          "period": "2026-11",
+          "actual": "5.7%",
+          "previous": "6.3%"
+        },
+        {
           "period": "2026-10",
-          "actual": "6.5%",
+          "actual": "6.3%",
           "previous": "6.3%"
         },
         {
@@ -378,39 +383,39 @@
           "period": "2026-02",
           "actual": "3.4%",
           "previous": "3.1%"
-        },
-        {
-          "period": "2026-01",
-          "actual": "3.1%",
-          "previous": "3.1%"
         }
       ]
     },
     "core_ppi_yoy": {
       "actual": "4.9%",
-      "previous": "5%",
-      "period": "2026-10",
+      "previous": "4.8%",
+      "period": "2026-11",
       "observationDate": "2026-10-01",
       "source": "U.S. Bureau of Labor Statistics",
       "history": [
         {
-          "period": "2026-10",
+          "period": "2026-11",
           "actual": "4.9%",
-          "previous": "5%"
+          "previous": "4.8%"
+        },
+        {
+          "period": "2026-10",
+          "actual": "4.8%",
+          "previous": "5.1%"
         },
         {
           "period": "2026-09",
-          "actual": "5%",
+          "actual": "5.1%",
           "previous": "4.8%"
         },
         {
           "period": "2026-08",
           "actual": "4.8%",
-          "previous": "4.8%"
+          "previous": "4.9%"
         },
         {
           "period": "2026-07",
-          "actual": "4.8%",
+          "actual": "4.9%",
           "previous": "5.1%"
         },
         {
@@ -437,11 +442,6 @@
           "period": "2026-02",
           "actual": "3.5%",
           "previous": "3.5%"
-        },
-        {
-          "period": "2026-01",
-          "actual": "3.5%",
-          "previous": "3.4%"
         }
       ]
     },
