@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-15T23:43:57.823324+00:00",
+  "updatedAt": "2026-12-16T19:57:52.053365+00:00",
   "metrics": {
     "jobless_claims": {
       "actual": "193K",
@@ -766,15 +766,21 @@
       "source": "FRED (official-source series)"
     },
     "retail_sales": {
-      "actual": "0.2%",
-      "previous": "0.8%",
-      "period": "2026-10",
-      "observationDate": "2026-10-01",
+      "actual": "0%",
+      "previous": "0.3%",
+      "period": "2026-11",
+      "observationDate": "2026-11-01",
       "history": [
+        {
+          "period": "2026-11",
+          "observationDate": "2026-11-01",
+          "actual": "0%",
+          "previous": "0.3%"
+        },
         {
           "period": "2026-10",
           "observationDate": "2026-10-01",
-          "actual": "0.2%",
+          "actual": "0.3%",
           "previous": "0.8%"
         },
         {
@@ -824,12 +830,6 @@
           "observationDate": "2026-02-01",
           "actual": "0.9%",
           "previous": "-0.6%"
-        },
-        {
-          "period": "2026-01",
-          "observationDate": "2026-01-01",
-          "actual": "-0.6%",
-          "previous": "0.1%"
         }
       ],
       "source": "FRED (official-source series)"
