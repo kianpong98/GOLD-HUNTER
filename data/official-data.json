@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-17T14:32:15.100026+00:00",
+  "updatedAt": "2026-12-23T16:42:19.260736+00:00",
   "metrics": {
     "jobless_claims": {
       "actual": "181K",
@@ -629,14 +629,20 @@
     },
     "pce": {
       "actual": "3.8%",
-      "previous": "3.7%",
-      "period": "2026-10",
-      "observationDate": "2026-10-01",
+      "previous": "3.9%",
+      "period": "2026-11",
+      "observationDate": "2026-11-01",
       "history": [
+        {
+          "period": "2026-11",
+          "observationDate": "2026-11-01",
+          "actual": "3.8%",
+          "previous": "3.9%"
+        },
         {
           "period": "2026-10",
           "observationDate": "2026-10-01",
-          "actual": "3.8%",
+          "actual": "3.9%",
           "previous": "3.7%"
         },
         {
@@ -686,38 +692,38 @@
           "observationDate": "2026-02-01",
           "actual": "2.8%",
           "previous": "2.7%"
-        },
-        {
-          "period": "2026-01",
-          "observationDate": "2026-01-01",
-          "actual": "2.7%",
-          "previous": "2.8%"
         }
       ],
       "source": "FRED (official-source series)"
     },
     "core_pce": {
-      "actual": "3.3%",
-      "previous": "3.1%",
-      "period": "2026-10",
-      "observationDate": "2026-10-01",
+      "actual": "3.4%",
+      "previous": "3.3%",
+      "period": "2026-11",
+      "observationDate": "2026-11-01",
       "history": [
+        {
+          "period": "2026-11",
+          "observationDate": "2026-11-01",
+          "actual": "3.4%",
+          "previous": "3.3%"
+        },
         {
           "period": "2026-10",
           "observationDate": "2026-10-01",
           "actual": "3.3%",
-          "previous": "3.1%"
+          "previous": "3.2%"
         },
         {
           "period": "2026-09",
           "observationDate": "2026-09-01",
-          "actual": "3.1%",
-          "previous": "3%"
+          "actual": "3.2%",
+          "previous": "3.1%"
         },
         {
           "period": "2026-08",
           "observationDate": "2026-08-01",
-          "actual": "3%",
+          "actual": "3.1%",
           "previous": "3%"
         },
         {
@@ -754,12 +760,6 @@
           "period": "2026-02",
           "observationDate": "2026-02-01",
           "actual": "3%",
-          "previous": "2.9%"
-        },
-        {
-          "period": "2026-01",
-          "observationDate": "2026-01-01",
-          "actual": "2.9%",
           "previous": "2.9%"
         }
       ],
