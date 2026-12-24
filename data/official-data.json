@@ -1,14 +1,20 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-23T16:42:19.260736+00:00",
+  "updatedAt": "2026-12-24T15:40:22.547887+00:00",
   "metrics": {
     "jobless_claims": {
       "actual": "181K",
-      "previous": "195K",
-      "period": "2026-12-12",
-      "observationDate": "2026-12-12",
+      "previous": "181K",
+      "period": "2026-12-19",
+      "observationDate": "2026-12-19",
       "source": "FRED (official-source series)",
       "history": [
+        {
+          "period": "2026-12-19",
+          "observationDate": "2026-12-19",
+          "actual": "181K",
+          "previous": "181K"
+        },
         {
           "period": "2026-12-12",
           "observationDate": "2026-12-12",
@@ -62,12 +68,6 @@
           "observationDate": "2026-10-17",
           "actual": "195K",
           "previous": "200K"
-        },
-        {
-          "period": "2026-10-10",
-          "observationDate": "2026-10-10",
-          "actual": "200K",
-          "previous": "198K"
         }
       ]
     },
