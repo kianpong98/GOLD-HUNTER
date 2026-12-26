@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T20:18:10.463159+00:00",
+  "updatedAt": "2026-12-26T23:44:45.839857+00:00",
   "gold": {
     "price": 3646.7,
     "changePct": 0.0,
@@ -8,8 +8,8 @@
     "delayed": true
   },
   "dxy": {
-    "price": 106.064,
-    "changePct": 0.0,
+    "price": 106.124,
+    "changePct": 0.05656961834364373,
     "timestamp": "2026-12-24T23:04:34+00:00",
     "source": "Yahoo Finance DX-Y.NYB",
     "delayed": true
