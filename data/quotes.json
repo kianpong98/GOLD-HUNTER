@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-27T02:52:41.852939+00:00",
+  "updatedAt": "2026-12-27T09:31:23.555647+00:00",
   "gold": {
-    "price": 3646.7,
-    "changePct": 0.0,
+    "price": 3651.5,
+    "changePct": 0.13162585351139885,
     "timestamp": "2026-12-24T18:44:57+00:00",
     "source": "Yahoo Finance GC=F",
     "delayed": true
